@@ -1,1 +1,1 @@
-[Tab](https://github.com/dimaili/new_repo/wiki/Table-of-Contents)
+[General Information](#general-information)
