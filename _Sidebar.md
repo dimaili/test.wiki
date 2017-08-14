@@ -1,4 +1,4 @@
-# Resource provider guide
+### Resource provider guide
 
 [General Information](#general-information)  
 [Availability](#availability)  
